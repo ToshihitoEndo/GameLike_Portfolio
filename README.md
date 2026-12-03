@@ -86,7 +86,7 @@ _(Runs on `localhost:3000` by default.)_
 ## 📖 Case Study
 
 For an in-depth look at the development process, design decisions, and technical challenges, check out the **case study**:  
-🔗 **[Read the Full Case Study](https://toshihito-endo.com/portfolio-website)**
+🔗 **[Read the Full Case Study](https://toshihito-endo.com/work/gamelikeportfolio)**
 
 ---
 
